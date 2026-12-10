@@ -25,6 +25,7 @@ hosts_2022="source.developers.google.com"
 #  - ssh.dev.azure.com & vs-ssh.visualstudio.com: sign in, then go to User settings -> SSH Public Keys
 #    (this is where the public key fingerprint is shown; it's not a setting)
 #  - source.developers.google.com: https://cloud.google.com/source-repositories/docs/cloning-repositories
+#  - codeberg.org https://codeberg.org/Codeberg/org/src/branch/main/Imprint.md#user-content-ssh-fingerprints
 
 fingerprints=$(mktemp -t)
 cleanup() {
